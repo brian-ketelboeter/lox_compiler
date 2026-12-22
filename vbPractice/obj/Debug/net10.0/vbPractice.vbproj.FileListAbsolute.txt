@@ -1,0 +1,14 @@
+/home/brian/practice/vbPractice/bin/Debug/net10.0/vbPractice
+/home/brian/practice/vbPractice/bin/Debug/net10.0/vbPractice.deps.json
+/home/brian/practice/vbPractice/bin/Debug/net10.0/vbPractice.runtimeconfig.json
+/home/brian/practice/vbPractice/bin/Debug/net10.0/vbPractice.dll
+/home/brian/practice/vbPractice/bin/Debug/net10.0/vbPractice.pdb
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.GeneratedMSBuildEditorConfig.editorconfig
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.AssemblyInfoInputs.cache
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.AssemblyInfo.vb
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.vbproj.CoreCompileInputs.cache
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.dll
+/home/brian/practice/vbPractice/obj/Debug/net10.0/refint/vbPractice.dll
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.pdb
+/home/brian/practice/vbPractice/obj/Debug/net10.0/vbPractice.genruntimeconfig.cache
+/home/brian/practice/vbPractice/obj/Debug/net10.0/ref/vbPractice.dll
